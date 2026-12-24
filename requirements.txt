@@ -8,4 +8,4 @@ uvicorn==0.54.0
 psycopg[binary]==3.3.9
 boto3==1.44.2
 # Ed25519 signatures and negative tests for external local-CI receipts.
-cryptography==50.0.2
+cryptography==51.0.1
