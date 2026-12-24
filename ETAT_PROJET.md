@@ -1,5 +1,13 @@
 # État du projet
 
+## Réconciliation du 24 décembre 2026
+
+- `main` observé à `3dd7c6a592e5dde55fab4241b7044eeaa62e66e1`, fusion de la PR #263.
+- PR #261 et #262 fusionnées respectivement en `a2185fe7bab7f2e20f3828da7a0ea54078776e32` et `65ead92c7b5468ed73ca0cd80c1779c6d5fd447e`. Les descriptions des PR donnent les reçus de qualification de leurs SHA candidats. La PR #263 indique 16/16 contrôles, 656 tests par version Python et 20 tests navigateur au SHA candidat `e8e7dcb74fb1df992afc1e3c99d1d081a6e7fa4c`.
+- Ces reçus concernent les SHA candidats. Aucun résultat de livraison ou d'acceptation éditoriale de `main` n'est établi par cette vérification.
+- Les PR de dépendances #264, #267, #269, #270, #271 et #272 sont ouvertes. Leurs contrôles doivent être vérifiés avant toute fusion.
+- Toute activation PC reste soumise à une validation humaine du SHA complet. Aucun déploiement n'a été déclenché pendant cette réconciliation.
+
 ## MISE À JOUR PHASE 0 — 22 novembre 2026 (réconciliation)
 
 - **SHA de référence `main` distant :** `4b2accaec8a7df3072135c6c3f57c37b292c6326` (merge PR #258, 2026-11-22T09:46:14Z).
